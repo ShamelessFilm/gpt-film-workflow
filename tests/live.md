@@ -21,7 +21,7 @@
 
 ## 1　首批已回，下一批还没投
 
-**v3.3.1 把顺序说完整。** [首次公开的交接](https://github.com/minghaoy456-glitch/gpt-film-workflow/blob/648401a0127b37cd2cab7fdab91124ec66566d39/example/live/resume.txt)在新聊天里能保住两人的音色窗，但有一轮只有操作卡列了图的顺序，动作变成先放钳才问话。加上顺序后，仍写过手先松开、钳再落下。第二次只改手部这一镜，才变成先落稳、后松手。当前练习的末段已经补入这两个限制。历史的[实投 P02 原文](../example/live/prompts/P02.txt)保持原样。
+**v3.3.1 把顺序说完整。** [首次公开的交接](https://github.com/ShamelessFilm/gpt-film-workflow/blob/648401a0127b37cd2cab7fdab91124ec66566d39/example/live/resume.txt)在新聊天里能保住两人的音色窗，但有一轮只有操作卡列了图的顺序，动作变成先放钳才问话。加上顺序后，仍写过手先松开、钳再落下。第二次只改手部这一镜，才变成先落稳、后松手。当前练习的末段已经补入这两个限制。历史的[实投 P02 原文](../example/live/prompts/P02.txt)保持原样。
 
 只拿独立生成词，不看其他说明。能否对出六张图和一条视频？母亲是否先问，钳口从一开始就张开，绿毡托住后手才松？不符合就发下句。
 
