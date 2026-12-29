@@ -2,7 +2,7 @@
 
 **带一句故事来。** 把它和[开工指令](FIRST.txt)一起交给 GPT，先拿到一场能演的戏、导演分镜，以及第一张参考图（底板）的生成词。还没选视频模型，也可以开始。
 
-**[下载整套 ZIP](https://github.com/minghaoy456-glitch/gpt-film-workflow/archive/refs/heads/main.zip)　·　[跟着网页一步步拍](guide/web.md)　·　[看看一部短片怎么剪成](example/live/README.md)　·　[不花生成额度，试一次换聊天](tests/short.md)**
+**[下载整套 ZIP](https://github.com/ShamelessFilm/gpt-film-workflow/archive/refs/heads/main.zip)　·　[跟着网页一步步拍](guide/web.md)　·　[看看一部短片怎么剪成](example/live/README.md)　·　[不花生成额度，试一次换聊天](tests/short.md)**
 
 这套流程来自**一整部连续剧的逐集制作、全剧合剪和电影版定剪**。后来换了人物、场景和故事，又用它把[《这场，您坐》](example/live/README.md)从一句话做到了成片。你可以沿着实作记录，看到每条生成词用了哪些图、回片哪里出了错，最后又剪进了哪几秒。
 
